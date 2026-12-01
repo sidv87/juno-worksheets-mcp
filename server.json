@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.junoworksheets/worksheets",
+  "title": "Juno Worksheets",
+  "description": "Custom printable worksheets for kids TK-8th grade, ordered by text. Info, samples, pricing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://junoworksheets.com",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.junoworksheets.com/mcp" }
+  ]
+}
